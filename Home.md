@@ -1,0 +1,3 @@
+Welcome to the Kats-Idea-Box wiki!
+A little about me for now.
+Music be an active part of my life since very young age. Experience varies from singing in choir at age 5 to solo and acappella performances. In addition to this, recorded 18 months of professional vocal training when I was 19 and have been a lyricist since 12. That is the song, here comes the dance: Tap, clogging and even some choreography starting at 8. Did somebody say musical instruments? Flute for 9 years and violin for 3.5 along with numerous percussion forays when needed.Bass guitar electric 1 year.  
